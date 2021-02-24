@@ -7,3 +7,5 @@ Generation 2 features superior items/buildings, able to rival most other mods.
 Generation Omega (3) features overpowered items/buildings, Generation Omega weapons are especially designed to defeat most decently overpowered mods.
 
 **More details to be provided in other pages of the Wiki.**
+
+_todo for this page: add links_
