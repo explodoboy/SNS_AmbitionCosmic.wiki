@@ -6,6 +6,7 @@ Generation 1 features the referred better-than-vanilla items/buildings.
 Generation 2 features superior items/buildings, able to rival most other mods.
 Generation Omega (3) features overpowered items/buildings, Generation Omega weapons are especially designed to defeat most decently overpowered mods.
 
-**More details to be provided in other pages of the Wiki.**
+**Links to wiki pages will be posted as I finish them.**
 
-_todo for this page: add links_
+/ (This page) [The root directory of the wiki.]
+[/About_SNS/Technologies](https://github.com/explodoboy/SNS_AmbitionCosmic/wiki/About.Technologies)
