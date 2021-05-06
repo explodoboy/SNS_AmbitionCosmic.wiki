@@ -8,6 +8,6 @@ Generation Omega (3) features overpowered items/buildings, Generation Omega weap
 
 **Links to wiki pages will be posted as I finish them.**
 
-/ (This page) [The root directory of the wiki.]
+**/** (This page) [The root directory of the wiki.]
 
 [/About_SNS/Technologies](https://github.com/explodoboy/SNS_AmbitionCosmic/wiki/About.Technologies)
