@@ -1,3 +1,5 @@
+[To Root [ / ]](https://github.com/explodoboy/SNS_AmbitionCosmic/wiki)
+
 There is a **lot** of technologies in SNS, divided up into three separate tiers, known internally as Generations. Each Generation is a major step-up in power and cost/time consumption, ranging from better than vanilla to able to stomp the VOID Faction mod. The amount of research points for each progressing technology grows larger and larger, requiring a lot of time and Pawns being invested into research.
 
 **Generation 0 is considered to be Ultratech-level. It is the gateway to SNS: AOTC.**
